@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chris DeGroote — Personal Webpage</title>
+  <meta name="description" content="Portfolio website for Chris DeGroote (MSIS @ Kelley)."/>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">CD</span>
+      <div>
+        <h1 class="site-title">Chris DeGroote</h1>
+        <p class="tagline">AI × ERP × Product — MSIS @ Kelley</p>
+      </div>
+    </div>
+    <nav aria-label="Primary" class="site-nav">
+      <a href="index.html">Home</a> | <a href="about.html">About Me</a> | <a href="resume.html">Resume</a> | <a href="projects.html" aria-current="page" class="active">Projects</a> | <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+<section class="section">
+  <h2>Recent Projects</h2>
+  <p class="hint">Highlights from the past month. This page is continuously updated; newsletters will capture major updates and insights.</p>
+
+  <article class="project">
+    <img src="images/Dialogflow.jpg" alt="Samsung Advisor prototype in Dialogflow console" />
+    <div class="project-text">
+      <h3>Samsung Advisor (US) — Dialogflow ES</h3>
+      <p>Rule-based assistant to guide U.S. shoppers across Samsung's smartphone lineup, grounded in a curated knowledge pack and safeguards.</p>
+      <ul>
+        <li>Intent design, slot-filling, fallback handling</li>
+        <li>RACEF prompts + responsible AI statements</li>
+      </ul>
+      <p><strong>Context:</strong> Designed for retail pre-sales guidance with clear guardrails and a controlled knowledge set to avoid hallucinations and ensure consistent recommendations.</p>
+      <p><strong>Outcomes:</strong> Delivered a scoped prototype and conversation design that clarified user flows, improved coverage of common shopper intents, and provided a handoff-ready spec for engineering.</p>
+    </div>
+  </article>
+
+  <article class="project">
+    <img src="images/Screenshot 2025-10-06 130034.png" alt="Supply chain nearshoring analytics dashboard screenshot" />
+    <div class="project-text">
+      <h3>Supply Chain Nearshoring Case</h3>
+      <p>Modeled Monterrey vs. U.S. nodes (capex, ramp risk, 1–2 day coverage), with sensitivity to freight volatility and USMCA rules.</p>
+      <ul>
+        <li>NPV/IRR scenarios, risk register, mitigation plan</li>
+        <li>Executive-ready slides and appendix</li>
+      </ul>
+      <p><strong>Context:</strong> Evaluated nearshoring options amid demand variability and policy constraints, balancing service levels against cost-to-serve and ramp timelines.</p>
+      <p><strong>Outcomes:</strong> Recommended a phased approach with quantified tradeoffs, highlighting break-even thresholds, key risks, and an operating plan stakeholders could act on.</p>
+    </div>
+  </article>
+</section>
+</main>
+  <footer class="site-footer">
+    <p>© 2025 Chris DeGroote · <a href="https://github.com/chris-degroote" target="_blank" rel="noopener" aria-label="Chris DeGroote on GitHub">GitHub</a> · Built with HTML, CSS, and a dash of JS</p>
+  </footer>
+  <script src="scripts.js" defer></script>
+</body>
+</html>
